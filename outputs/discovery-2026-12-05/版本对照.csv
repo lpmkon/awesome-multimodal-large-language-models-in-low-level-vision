@@ -1,0 +1,41 @@
+﻿候选号,Title,arXiv ID,首次公开日,最新更新日,版本ID,处置,底表篇号
+D001,Vision-Language Model Guided Image Restoration,2512.17292,2025-12-19,2025-12-19,2512.17292v1,同ID所有版本只计一篇；发表与改名不计新,P082
+D002,Restore-R1: Efficient Image Restoration Agents via Reinforcement Learning with Multimodal LLM Perceptual Feedback,2512.18599,2025-12-21,2026-04-06,2512.18599v2,同ID所有版本只计一篇；发表与改名不计新,
+D004,MedQ-UNI: Toward Unified Medical Image Quality Assessment and Restoration via Vision-Language Modeling,2603.18465,2026-03-19,2026-03-19,2603.18465v1,同ID所有版本只计一篇；发表与改名不计新,P331
+D006,TIR-Agent: Training an Explorative and Efficient Agent for Image Restoration,2603.27742,2026-03-29,2026-07-08,2603.27742v2,同ID所有版本只计一篇；发表与改名不计新,P307
+D009,Parameter-Efficient Adaptation of a Multi-Stream Vision-Language Framework for Blind Image Quality Assessment,2606.02002,2026-06-01,2026-07-20,2606.02002v3,同ID所有版本只计一篇；发表与改名不计新,
+D010,LL-Bench: Rethinking Low-Level Vision Evaluation in the Era of Large-Scale Generative Models,2606.02535,2026-06-01,2026-06-01,2606.02535v1,同ID所有版本只计一篇；发表与改名不计新,P250
+D015,DAL-PCQA: Enabling Distortion-Level and Language-Driven Reasoning for Point Cloud Quality Assessment,2606.07938,2026-06-06,2026-06-06,2606.07938v1,同ID所有版本只计一篇；发表与改名不计新,P247
+D016,Robust-U1: Can MLLMs Self-Recover Corrupted Visual Content for Robust Understanding?,2606.08063,2026-06-06,2026-06-06,2606.08063v1,同ID所有版本只计一篇；发表与改名不计新,P030
+D019,IterCAD: An Iterative Multimodal Agent for Visually-Grounded CAD Generation and Editing,2606.13368,2026-06-11,2026-08-31,2606.13368v3,同ID所有版本只计一篇；发表与改名不计新,
+D020,RepFusion: Leveraging Multimodal Priors for Denoising in Representation Space,2606.14700,2026-06-12,2026-11-10,2606.14700v2,同ID所有版本只计一篇；发表与改名不计新,
+D021,Tool-IQA: Augmenting Image Quality Assessment with Simple Tools,2606.16082,2026-06-15,2026-06-15,2606.16082v1,同ID所有版本只计一篇；发表与改名不计新,P251
+D022,Decoupling Semantics from Distortions: Multi-Scale Two-Stream Vision-Language Alignment for AI-Generated Image Quality Assessment,2606.16799,2026-06-15,2026-06-15,2606.16799v1,同ID所有版本只计一篇；发表与改名不计新,P248
+D023,Unified Multimodal Autoregressive Modeling with Shared Context-Visual Tokenizer is Key to Unification,2606.18249,2026-06-16,2026-06-17,2606.18249v2,同ID所有版本只计一篇；发表与改名不计新,
+D024,Multimodal Image Colorization: Quantifying the Impact of Text-Conditioned Guidance on Grayscale-to-Color Translation,2606.20722,2026-06-16,2026-06-16,2606.20722v1,同ID所有版本只计一篇；发表与改名不计新,P123
+D027,Self-Evolving Agentic Image Restoration via Deliberate Planning and Intuitive Execution,2606.28971,2026-06-27,2026-09-07,2606.28971v2,同ID所有版本只计一篇；发表与改名不计新,P312
+D029,LEIQ-Assessor: Multi-dimensional Quality Assessment of Low-light Enhanced Images via Multi-task Learning,2606.29752,2026-06-29,2026-06-29,2606.29752v1,同ID所有版本只计一篇；发表与改名不计新,P249
+D032,Language-Assisted Super-Resolution from Real-World Low-Resolution Patches,2606.31363,2026-06-30,2026-07-02,2606.31363v2,同ID所有版本只计一篇；发表与改名不计新,
+D036,AbsoluteDegradation: A Physics-Inspired Synthetic Film-Degradation Pipeline and Archival Film Restoration Benchmark,2607.02131,2026-07-02,2026-11-04,2607.02131v2,同ID所有版本只计一篇；发表与改名不计新,
+D039,DiffCVE: Diffusion-based Compressed Video Enhancement,2607.07195,2026-07-08,2026-11-12,2607.07195v2,同ID所有版本只计一篇；发表与改名不计新,
+D040,Ortho2CAD: 3D CAD generation from orthographic drawings using vision language models,2607.08891,2026-07-09,2026-08-11,2607.08891v2,同ID所有版本只计一篇；发表与改名不计新,
+D041,Simon-SR: Spatially Adaptive Modulation and Visual Prompt Adaptation for Text-Reinforced Super-Resolution,2607.09351,2026-07-10,2026-09-30,2607.09351v2,同ID所有版本只计一篇；发表与改名不计新,
+D052,IndustryForge-27B: A Domain-Enhanced Multimodal Foundation Model for Industrial CAD,2607.28050,2026-07-30,2026-10-20,2607.28050v2,同ID所有版本只计一篇；发表与改名不计新,
+D056,OmniVR: Audio-Video Conditional Generation for Archival Footage Restoration,2608.04224,2026-08-04,2026-09-28,2608.04224v2,同ID所有版本只计一篇；发表与改名不计新,
+D058,RA-CAD: Learning Post-Execution Critique for State-Aware Text-to-CAD Generation,2608.05714,2026-08-06,2026-11-28,2608.05714v5,同ID所有版本只计一篇；发表与改名不计新,
+D060,Degradation-Aware Prompt Learning with Cross-Modal Compensation for Adverse Weather Removal,2608.06939,2026-08-07,2026-08-10,2608.06939v2,同ID所有版本只计一篇；发表与改名不计新,
+D063,Test-Time Scaling for CAD Generation via Verifier-Free Consensus Selection,2608.09706,2026-08-10,2026-08-14,2608.09706v2,同ID所有版本只计一篇；发表与改名不计新,
+D066,VLM- and LLM-Driven Multi-Agent System for PET Image Denoising,2608.13791,2026-08-13,2026-08-24,2608.13791v2,同ID所有版本只计一篇；发表与改名不计新,
+D070,IterCAD: Iterative Program Repair for CAD Code Generation from Orthographic Views,2608.24020,2026-08-25,2026-09-05,2608.24020v2,同ID所有版本只计一篇；发表与改名不计新,
+D080,CIT-CAD: Constraint Intent Tree-based CAD Code Generation and Verification,2609.07434,2026-09-07,2026-09-13,2609.07434v2,同ID所有版本只计一篇；发表与改名不计新,
+D085,Paint-Anything: Unified Any-Color Control for Image Generation and Editing,2609.20816,2026-09-17,2026-11-19,2609.20816v3,同ID所有版本只计一篇；发表与改名不计新,
+D088,A Design-Intent-Preserving Agent Harness for Parametric CAD Modeling,2609.22688,2026-09-19,2026-10-31,2609.22688v4,同ID所有版本只计一篇；发表与改名不计新,
+D091,Enhanced Video Text Editing with Trajectory-Aligned Glyph Rendering,2609.34178,2026-09-28,2026-10-06,2609.34178v2,同ID所有版本只计一篇；发表与改名不计新,
+D093,Beyond Spatial-Domain Supervision: A Relation Constrained Space for Multi-Modal Image Fusion,2609.38968,2026-09-30,2026-11-03,2609.38968v2,同ID所有版本只计一篇；发表与改名不计新,
+D101,CADFather: Autonomous CAD Reconstruction through Coordinated Tool Use,2610.09127,2026-10-06,2026-11-24,2610.09127v3,同ID所有版本只计一篇；发表与改名不计新,
+D102,HarnessIR: Harnessing Multimodal Foundation Models for Universal Real-World Image Restoration,2610.10133,2026-10-07,2026-10-19,2610.10133v3,同ID所有版本只计一篇；发表与改名不计新,
+D108,UniField++: A Unified Agentic Framework with Loop Reasoning for MRI Field-Strength Enhancement,2610.22982,2026-10-16,2026-11-24,2610.22982v3,同ID所有版本只计一篇；发表与改名不计新,
+D119,Blueprint2CAD: Benchmarking Foundation Models on Engineering Drawing-to-CAD Render Correspondence,2611.02433,2026-11-02,2026-11-11,2611.02433v3,同ID所有版本只计一篇；发表与改名不计新,
+D124,Perceptual Weight Space Programming for Diffusion Super-Resolution,2611.18690,2026-11-03,2026-11-19,2611.18690v2,同ID所有版本只计一篇；发表与改名不计新,
+D141,AI agents can redesign engineering parts with more than a thousand CAD parameters and nonlinear simulations,2611.26003,2026-11-19,2026-11-22,2611.26003v2,同ID所有版本只计一篇；发表与改名不计新,
+D152,CodingVBench: Rethinking Video Quality Evaluation Beyond Generative Models,2611.36927,2026-11-27,2026-12-01,2611.36927v2,同ID所有版本只计一篇；发表与改名不计新,
