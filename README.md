@@ -52,6 +52,7 @@
         - [3.3.2 Video Processing Tasks](#332-video-processing-tasks)
         - [3.3.3 3D Processing Tasks](#333-3d-processing-tasks)
   - [Datasets](#datasets)
+    - [Benchmark and Evaluation Papers](#benchmark-and-evaluation-papers)
   - [Related Surveys Recommended](#related-surveys-recommended)
   - [Other Awesome VLM Papers](#others)
 
@@ -78,6 +79,7 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | ![Star](https://img.shields.io/github/stars/icandle/GenDR.svg?style=social&label=Star) <br> [**GenDR: Lighten Generative Detail Restoration**](https://iclr.cc/virtual/2026/poster/10006763) <br> | ICLR | 2025-03 | [Github](https://github.com/icandle/GenDR) |
 | ![Star](https://img.shields.io/github/stars/Roveer/Patch-Based-Adapter.svg?style=social&label=Star) <br> [**Ultra High-Resolution Image Inpainting with Patch-Based Content Consistency Adapter**](https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Ultra_High-Resolution_Image_Inpainting_with_Patch-Based_Content_Consistency_Adapter_ICCV_2025_paper.html) <br> | ICCV | 2025-10 | [Github](https://github.com/Roveer/Patch-Based-Adapter) |
 | [**Global-Local Dual Perception for MLLMs in High-Resolution Text-Rich Image Translation**](https://eccv.ecva.net/virtual/2026/poster/5236) <br> | ECCV | 2026-02 | [-](-) |
+| [**ResVision: Spectrum-Matched Resizing and Context-Preserving Inspection for VLMs**](https://arxiv.org/abs/2611.26318) <br> | arXiv | 2026-11 | – |
 
 ##### <a id="112-feature-fusion">1.1.2 Feature Fusion</a>
 
@@ -104,6 +106,8 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | ![Star](https://img.shields.io/github/stars/W-JG/RAP-SR.svg?style=social&label=Star) <br> [**RAP-SR: RestorAtion Prior Enhancement in Diffusion Models for Realistic Image Super-Resolution**](https://doi.org/10.1609/aaai.v39i7.32832) <br> | AAAI | 2024-12 | [Github](https://github.com/W-JG/RAP-SR) |
 | ![Star](https://img.shields.io/github/stars/GaoMY-521/CaPL_Code.svg?style=social&label=Star) <br> [**Causality-guided Prompt Learning for Vision-language Models via Visual Granulation**](https://openaccess.thecvf.com/content/ICCV2025/html/Gao_Causality-guided_Prompt_Learning_for_Vision-language_Models_via_Visual_Granulation_ICCV_2025_paper.html) <br> | ICCV | 2025-09 | [Github](https://github.com/GaoMY-521/CaPL_Code) |
 | ![Star](https://img.shields.io/github/stars/OUC-YER/SePL-DeepfakeDetection.svg?style=social&label=Star) <br> [**Generalizable Face Forgery Detection via Separable Prompt Learning**](https://arxiv.org/abs/2604.17307) <br> | arXiv | 2026-04 | [Github](https://github.com/OUC-YER/SePL-DeepfakeDetection) |
+| ![Star](https://img.shields.io/github/stars/CHT05017/ICAIS26-SimonSR.svg?style=social&label=Star) <br> [**Simon-SR: Spatially Adaptive Modulation and Visual Prompt Adaptation for Text-Reinforced Super-Resolution**](https://arxiv.org/abs/2607.09351) <br> | arXiv | 2026-07 | [Github](https://github.com/CHT05017/ICAIS26-SimonSR) |
+| [**UBLLIE: Unified Backlight and Low-Light Image Enhancement**](https://arxiv.org/abs/2608.04429) <br> | arXiv | 2026-08 | – |
 
 ##### <a id="122-instruction-tuning-for-restoration">1.2.2 Instruction Tuning for Restoration</a>
 
@@ -111,6 +115,8 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 |:--------|:--------:|:--------:|:--------:|
 | ![Star](https://img.shields.io/github/stars/Q-Future/Q-Instruct.svg?style=social&label=Star) <br> [**Q-Instruct: Improving Low-Level Visual Abilities for Multi-Modality Foundation Models**](https://openaccess.thecvf.com/content/CVPR2024/html/Wu_Q-Instruct_Improving_Low-level_Visual_Abilities_for_Multi-modality_Foundation_Models_CVPR_2024_paper.html) <br> | CVPR | 2023-11 | [Github](https://github.com/Q-Future/Q-Instruct) |
 | [**Lumina-OmniLV: A Unified Multimodal Framework for General Low-Level Vision**](https://doi.org/10.1007/978-3-032-37041-9_22) <br> | ECCV | 2025-04 | [-](-) |
+| [**ImIR: Image-Instruction Tuning for All-in-One Image Restoration**](https://arxiv.org/abs/2609.25267) <br> | ACCV 2026 (accepted) | 2026-09 | – |
+| [**CrossPair: Unlocking Generalist Visual Transformation Learning in Image Editors**](https://arxiv.org/abs/2610.34333) <br> | arXiv | 2026-10 | – |
 
 #### <a id="13-output-head-adaptation-from-tokens-to-pixels">1.3 Output Head Adaptation: From Tokens to Pixels</a>
 
@@ -126,8 +132,9 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | ![Star](https://img.shields.io/github/stars/Joyies/TVT.svg?style=social&label=Star) <br> [**Fine-structure Preserved Real-world Image Super-resolution via Transfer VAE Training**](https://openaccess.thecvf.com/content/ICCV2025/html/Yi_Fine-structure_Preserved_Real-world_Image_Super-resolution_via_Transfer_VAE_Training_ICCV_2025_paper.html) <br> | ICCV | 2025-07 | [Github](https://github.com/Joyies/TVT) |
 | ![Star](https://img.shields.io/github/stars/jqtangust/Robust-U1.svg?style=social&label=Star) <br> [**Robust-U1: Can MLLMs Self-Recover Corrupted Visual Content for Robust Understanding?**](https://icml.cc/virtual/2026/poster/64986) <br> | ICML | 2026-06 | [Github](https://github.com/jqtangust/Robust-U1) |
 | ![Star](https://img.shields.io/github/stars/wdrink/ARM.svg?style=social&label=Star) <br> [**ARM: An AutoRegressive Large Multimodal Model with Unified Discrete Representations**](https://arxiv.org/abs/2606.11188) <br> | arXiv | 2026-06 | [Github](https://github.com/wdrink/ARM) |
-| ![Star](https://img.shields.io/github/stars/ShareLab-SII/UniAR.svg?style=social&label=Star) <br> [**Unified Multimodal Autoregressive Modeling with Shared Context-Visual Tokenizer is Key to Unification**](https://arxiv.org/abs/2606.18249) <br> | arXiv | 2026-06 | [Github](https://github.com/ShareLab-SII/UniAR) |
-| [**From Restoration to Redrawing: Revitalizing Ancient Chinese Characters by SVG Code Generation and Editing**](https://arxiv.org/abs/2611.24084) <br> | arXiv | 2026-11 | – |
+| ![Star](https://img.shields.io/github/stars/ShareLab-SII/UniAR.svg?style=social&label=Star) <br> [**Unified Multimodal Autoregressive Modeling with Shared Context-Visual Tokenizer is Key to Unification**](https://arxiv.org/abs/2606.18249) <br> | ICML | 2026-06 | [Github](https://github.com/ShareLab-SII/UniAR) |
+| [**Rosetta Stone For Unified MLLMs: A Unified Tokenizer to Decipher Understanding and Generation**](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Rosetta_Stone_For_Unified_MLLMs_A_Unified_Tokenizer_to_Decipher_CVPR_2026_paper.html) <br> | CVPR | 2026-06 | – |
+| [**Studying Image Tokenizers as Visual Languages in Unified Multimodal Models**](https://arxiv.org/abs/2609.09143) <br> | arXiv | 2026-09 | – |
 
 #### <a id="14-parameter-efficient-fine-tuning-in-restoration">1.4 Parameter-Efficient Fine-Tuning in Restoration</a>
 
@@ -144,8 +151,9 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | [**RDDM: Practicing RAW Domain Diffusion Model for Real-world Image Restoration**](https://arxiv.org/abs/2508.19154) <br> | arXiv | 2025-08 | [-](-) |
 | [**BIR-Adapter: A parameter-efficient diffusion adapter for blind image restoration**](https://doi.org/10.1016/j.patcog.2026.113824) <br> | PR | 2025-09 | [-](-) |
 | ![Star](https://img.shields.io/github/stars/RedMediaTech/ODTSR.svg?style=social&label=Star) <br> [**One-Step Diffusion Transformer for Controllable Real-World Image Super-Resolution**](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.html) <br> | CVPR | 2025-11 | [Github](https://github.com/RedMediaTech/ODTSR) |
-| [**ImIR: Image-Instruction Tuning for All-in-One Image Restoration**](https://arxiv.org/abs/2609.25267) <br> | ACCV 2026 (accepted) | 2026-09 | – |
 | [**UniTele: Learning Device-Conditioned Degradations for Unified Smartphone Telephoto Super-Resolution**](https://arxiv.org/abs/2610.39617) <br> | arXiv | 2026-10 | – |
+| [**Beyond Resemblance: Image Fusion Reimagined**](https://arxiv.org/abs/2611.25453) <br> | arXiv | 2026-11 | – |
+| [**PREEN: Exemplar-Based Color Style Transfer with Smartphone Editor Presets**](https://arxiv.org/abs/2610.36896) <br> | WACV 2027 (accepted) | 2026-10 | – |
 
 ##### <a id="142-freezing-strategies">1.4.2 Freezing Strategies</a>
 
@@ -155,6 +163,7 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | ![Star](https://img.shields.io/github/stars/NVlabs/prismer.svg?style=social&label=Star) <br> [**Prismer: A Vision-Language Model with Multi-Task Experts**](https://arxiv.org/abs/2303.02506) <br> | TMLR | 2023-03 | [Github](https://github.com/NVlabs/prismer) |
 | ![Star](https://img.shields.io/github/stars/bytetriper/LM4LV.svg?style=social&label=Star) <br> [**LM4LV: A Frozen Large Language Model for Low-level Vision Tasks**](https://arxiv.org/abs/2405.15734) <br> | arXiv | 2024-05 | [Github](https://github.com/bytetriper/LM4LV) |
 | ![Star](https://img.shields.io/github/stars/ziqipang/LM4VisualEncoding.svg?style=social&label=Star) <br> [**Frozen Transformers in Language Models Are Effective Visual Encoder Layers**](https://proceedings.iclr.cc/paper_files/paper/2024/hash/03cd3cf3f74d4f9ce5958de269960884-Abstract-Conference.html) <br> | ICLR | 2023-10 | [Github](https://github.com/ziqipang/LM4VisualEncoding) |
+| ![Star](https://img.shields.io/github/stars/RedRoman/Omni-H3.svg?style=social&label=Star) <br> [**Omni-H3-Image: Constrained Foundation Priors Usher in a New Era of All-in-One Blind Image Restoration**](https://arxiv.org/abs/2611.28836) <br> | arXiv | 2026-11 | [Github](https://github.com/RedRoman/Omni-H3) |
 
 ---
 
@@ -216,12 +225,17 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | [**Enhancing Single-Image Facial Demorphing using Multimodal Large Language Models**](https://arxiv.org/abs/2605.25442) <br> | arXiv | 2026-05 | [-](-) |
 | [**Leveraging Multimodal Large Language Models for All-in-One Image Restoration via a Mixture of Frequency Experts**](https://arxiv.org/abs/2605.11444) <br> | arXiv | 2026-05 | [-](-) |
 | [**CogSENet: Blind Image Deblurring with Blur-Conditioned Semantic Routing and Explicit Frequency Fusion**](https://eccv.ecva.net/virtual/2026/poster/3247) <br> | ECCV | 2026-06 | – |
-| [**RTE-FM-Dehazer: Radiative Transfer Equation Inspired Flow Matching for Real-World Image Dehazing**](https://eccv.ecva.net/virtual/2026/poster/4242) <br> | ECCV | 2026-07 | – |
-| ![Star](https://img.shields.io/github/stars/CHT05017/ICAIS26-SimonSR.svg?style=social&label=Star) <br> [**Simon-SR: Spatially Adaptive Modulation and Visual Prompt Adaptation for Text-Reinforced Super-Resolution**](https://arxiv.org/abs/2607.09351) <br> | arXiv | 2026-07 | [Github](https://github.com/CHT05017/ICAIS26-SimonSR) |
-| ![Star](https://img.shields.io/github/stars/fanamber831/DCMPC-Net.svg?style=social&label=Star) <br> [**Degradation-Aware Prompt Learning with Cross-Modal Compensation for Adverse Weather Removal**](https://arxiv.org/abs/2608.06939) <br> | arXiv | 2026-08 | [Github](https://github.com/fanamber831/DCMPC-Net) |
+| ![Star](https://img.shields.io/github/stars/fanamber831/DCMPC-Net.svg?style=social&label=Star) <br> [**Degradation-Aware Prompt Learning with Cross-Modal Compensation for Adverse Weather Removal**](https://arxiv.org/abs/2608.06939) <br> | TIP | 2026-08 | [Github](https://github.com/fanamber831/DCMPC-Net) |
 | [**Reading the Unreadable: Text-Aware Image Super-Resolution Needs Reasoning**](https://neurips.cc/virtual/2026/poster/150742) <br> | NeurIPS | 2026-11 | – |
 | [**Generate, Align, and Restore: MLLM-Empowered Diffusion for Generalizable Low-light Image Enhancement**](https://arxiv.org/abs/2611.19285) <br> | arXiv | 2026-11 | – |
-| [**TDD: Target-Discrepancy Distillation for Underwater Image Enhancement**](https://arxiv.org/abs/2611.32467) <br> | arXiv | 2026-11 | – |
+| [**Stage-Aware Robust Multimodal Prior Guidance for Diffusion-Based Image Super-Resolution**](https://www.mdpi.com/2079-9292/15/14/3059) <br> | Electronics | 2026-07 | – |
+| [**MagnifiQ: Patch-aware Text Guided Progressive Upscaling for High-Resolution Image Restoration**](https://arxiv.org/abs/2608.14543) <br> | ECCV WS (LoViF) | 2026-08 | – |
+| [**Beyond Uniform Restoration: Empowering All-in-One Restoration with Pixel-Level Multimodal Guidance**](https://arxiv.org/abs/2608.09482) <br> | ACM MM | 2026-08 | – |
+| [**Rethinking Underwater Image Enhancement: Learning through Text-Guided Degradation Curriculum**](https://arxiv.org/abs/2610.29569) <br> | arXiv | 2026-10 | – |
+| [**An Efficient Training Paradigm for Image Restoration via Improved Fr'echet Loss**](https://arxiv.org/abs/2611.20805) <br> | arXiv | 2026-11 | – |
+| [**Text-Driven Fusion for Infrared and Visible Images: Achieving Image Scene Adaptation on Hyperbolic Space**](https://arxiv.org/abs/2606.15104) <br> | ICML | 2026-06 | [Github](https://github.com/Shaoyun2023/TEDFusion) |
+| [**Unleashing the Power of Text: Text-Guided Flow Matching for Image Fusion under Complex Degradations**](https://arxiv.org/abs/2608.00530) <br> | arXiv | 2026-08 | – |
+| [**IT-TextFusion: Iterative Text-Image Interaction with Text-Guided Residual Refinement for Degradation-Aware Image Fusion**](https://arxiv.org/abs/2609.01092) <br> | AIAS | 2026-09 | – |
 
 ##### <a id="212-language-driven-manipulation">2.1.2 Language-Driven Manipulation</a>
 
@@ -261,11 +275,12 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | ![Star](https://img.shields.io/github/stars/lvxiangyu11/SeamEdit.svg?style=social&label=Star) <br> [**SeamEdit: A Black-Box VLM-Agnostic Pipeline for Large-Image Semantic Editing**](https://arxiv.org/abs/2606.13041) <br> | arXiv | 2026-06 | [Github](https://github.com/lvxiangyu11/SeamEdit) |
 | ![Star](https://img.shields.io/github/stars/Tele-AI/TeleStyleV2.svg?style=social&label=Star) <br> [**TeleStyle V2: Beyond Content-Preserving Style Transfer with Self-Distillation and Distribution-Matching-Distillation**](https://arxiv.org/abs/2606.20709) <br> | arXiv | 2026-06 | [Github](https://github.com/Tele-AI/TeleStyleV2) |
 | [**When Recovery Matters: The Blind Spot of Surrogate Privacy in MLLM Editing**](https://arxiv.org/abs/2606.07171) <br> | arXiv | 2026-06 | [-](-) |
-| ![Star](https://img.shields.io/github/stars/HeyufeiAnto/Confusion.svg?style=social&label=Star) <br> [**ConFusion: Continuous Fusion Space Learning for Fine-Grained Controllable Infrared and Visible Image Fusion**](https://arxiv.org/abs/2607.23600) <br> | arXiv | 2026-07 | [Github](https://github.com/HeyufeiAnto/Confusion) |
-| [**MDTD-ArtIR: Benchmarking Image Editing and Restoration Models for Art Image Restoration under Texture-Overlay Degradations**](https://arxiv.org/abs/2608.00736) <br> | arXiv | 2026-08 | – |
+| ![Star](https://img.shields.io/github/stars/HeyufeiAnto/Confusion.svg?style=social&label=Star) <br> [**ConFusion: Continuous Fusion Space Learning for Fine-Grained Controllable Infrared and Visible Image Fusion**](https://arxiv.org/abs/2607.23600) <br> | ACM MM | 2026-07 | [Github](https://github.com/HeyufeiAnto/Confusion) |
 | ![Star](https://img.shields.io/github/stars/DragonisCV/EyeControl.svg?style=social&label=Star) <br> [**Dotting the Eye: An Intent-Driven Image Retouching Agent for Visual Focus Enhancement**](https://arxiv.org/abs/2609.01148) <br> | ECCV | 2026-09 | [Github](https://github.com/DragonisCV/EyeControl) |
 | [**Paint-Anything: Unified Any-Color Control for Image Generation and Editing**](https://arxiv.org/abs/2609.20816) <br> | arXiv | 2026-09 | – |
-| [**PREEN: Exemplar-Based Color Style Transfer with Smartphone Editor Presets**](https://arxiv.org/abs/2610.36896) <br> | WACV 2027 (accepted) | 2026-10 | – |
+| [**InstantRetouch: Efficient and High-Fidelity Instruction-Guided Image Retouching with Bilateral Space**](https://arxiv.org/abs/2606.05071) <br> | CVPR | 2026-06 | [Github](https://github.com/OpenImagingLab/InstantRetouch) |
+| [**Geniebrush: a text-guided multimodal image restoration and editing framework for complex scenes**](https://link.springer.com/article/10.1007/s10462-026-11602-w) <br> | AIR | 2026-06 | – |
+| [**FlowTool: Controlling Tool Parameter in Image Retouching via Flow Matching**](https://arxiv.org/abs/2609.35673) <br> | arXiv | 2026-09 | – |
 
 ##### <a id="213-subject-aware-restoration">2.1.3 Subject-Aware Restoration</a>
 
@@ -279,6 +294,9 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | [**EAM: Enhancing Anything with Diffusion Transformers for Blind Super-Resolution**](https://arxiv.org/abs/2505.05209) <br> | arXiv | 2025-05 | [-](-) |
 | [**Empowering Semantic-Sensitive Underwater Image Enhancement with VLM**](https://doi.org/10.1609/aaai.v40i5.37376) <br> | AAAI | 2026-03 | [-](-) |
 | ![Star](https://img.shields.io/github/stars/jd-opensource/JoyAI-Image.svg?style=social&label=Star) <br> [**JoyAI-Image: Awaking Spatial Intelligence in Unified Multimodal Understanding and Generation**](https://arxiv.org/abs/2605.04128) <br> | arXiv | 2026-05 | [Github](https://github.com/jd-opensource/JoyAI-Image) |
+| [**Fixing the Last Mile: Failure-Aware Image Restoration with Region-Specific Guidance**](https://arxiv.org/abs/2611.26456) <br> | arXiv | 2026-11 | – |
+| [**FreeDeshadow: Shadow Removal for User-Specified Objects With Multimodal Prompts**](https://arxiv.org/abs/2611.14608) <br> | arXiv | 2026-11 | – |
+| [**When Diffusion Models Forget Who You Are: Identity Preservation in Face Inpainting under Large Occlusions**](https://arxiv.org/abs/2608.04820) <br> | arXiv | 2026-08 | – |
 
 #### <a id="22-vlm-as-degradation-interpreter-visual-prompting--context">2.2 VLM as Degradation Interpreter: Visual-Prompting & Context</a>
 
@@ -348,8 +366,7 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | [**Nested Unfolding Network for Real-World Concealed Object Segmentation**](https://doi.org/10.1007/978-3-032-37372-4_12) <br> | ECCV | 2025-11 | [-](-) |
 | [**VL-UR: Vision-Language-guided Universal Restoration of Images Degraded by Adverse Weather Conditions**](https://doi.org/10.1109/icme59968.2025.11209564) <br> | ACM MM | 2025-04 | [-](-) |
 | [**VLM-Augmented Degradation Modeling for Image Restoration Under Adverse Weather Conditions**](https://doi.org/10.1109/icac65379.2025.11196306) <br> | ICAC | 2025-08 | [-](-) |
-| [**Fixing the Last Mile: Failure-Aware Image Restoration with Region-Specific Guidance**](https://arxiv.org/abs/2611.26456) <br> | arXiv | 2026-11 | – |
-| ![Star](https://img.shields.io/github/stars/RedRoman/Omni-H3.svg?style=social&label=Star) <br> [**Omni-H3-Image: Constrained Foundation Priors Usher in a New Era of All-in-One Blind Image Restoration**](https://arxiv.org/abs/2611.28836) <br> | arXiv | 2026-11 | [Github](https://github.com/RedRoman/Omni-H3) |
+| [**DORIS: Polarization Aware Multimodal Degradation Perception for Underwater Image Restoration**](https://arxiv.org/abs/2610.17991) <br> | arXiv | 2026-10 | – |
 
 #### <a id="23-vlm-as-quality-evaluator-perception-and-assessment">2.3 VLM as Quality Evaluator: Perception and Assessment</a>
 
@@ -427,21 +444,16 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | [**Parameter-Efficient Adaptation of a Multi-Stream Vision-Language Framework for Blind Image Quality Assessment**](https://arxiv.org/abs/2606.02002) <br> | arXiv | 2026-06 | – |
 | ![Star](https://img.shields.io/github/stars/sunwei925/DroneIQA-VLE.svg?style=social&label=Star) <br> [**DroneIQA-VLE: Multi-Task Drone Image Quality Assessment via Vision-Language Ensemble**](https://arxiv.org/abs/2607.00416) <br> | arXiv | 2026-07 | [Github](https://github.com/sunwei925/DroneIQA-VLE) |
 | ![Star](https://img.shields.io/github/stars/zibuyu-02/IQA-T1.svg?style=social&label=Star) <br> [**IQA-T1: Tool-based Visual Evidence Reasoning for Image Quality Assessment**](https://eccv.ecva.net/virtual/2026/poster/4383) <br> | ECCV | 2026-07 | [Github](https://github.com/zibuyu-02/IQA-T1) |
-| [**Multi-Dimensional Quality Assessment for AI-Generated Human-Centric Videos: Dataset and Model**](https://arxiv.org/abs/2607.16742) <br> | arXiv | 2026-07 | – |
-| [**CodecArena: Codec Quality Assessment via Visual Reinforcement Learning**](https://arxiv.org/abs/2608.09139) <br> | arXiv | 2026-08 | – |
 | ![Star](https://img.shields.io/github/stars/jzhws/LLaVA-Assessor.svg?style=social&label=Star) <br> [**LLaVA-Assessor: Building the Foundation LMM For Visual Quality Assessment**](https://arxiv.org/abs/2609.26205) <br> | arXiv | 2026-08 | [Github](https://github.com/jzhws/LLaVA-Assessor) |
-| ![Star](https://img.shields.io/github/stars/LQAMEI/ACL-IQA.svg?style=social&label=Star) <br> [**Bridging Adversarial and Collaborative Learning for AI-Generated Image Quality Assessment**](https://arxiv.org/abs/2608.24372) <br> | arXiv | 2026-08 | [Github](https://github.com/LQAMEI/ACL-IQA) |
+| ![Star](https://img.shields.io/github/stars/LQAMEI/ACL-IQA.svg?style=social&label=Star) <br> [**Bridging Adversarial and Collaborative Learning for AI-Generated Image Quality Assessment**](https://arxiv.org/abs/2608.24372) <br> | TIP | 2026-08 | [Github](https://github.com/LQAMEI/ACL-IQA) |
 | [**From Glance to Scrutiny: Progressive Distortion Reasoning for Fine-Grained Image Quality Assessment**](https://arxiv.org/abs/2609.08316) <br> | arXiv | 2026-09 | – |
-| [**Scientific Image Quality Assessment via Multi-modal Retrieval-Augmented Generation**](https://arxiv.org/abs/2609.19634) <br> | arXiv | 2026-09 | – |
-| ![Star](https://img.shields.io/github/stars/Duke-I3T-Lab/RateAR.svg?style=social&label=Star) <br> [**Harnessing Vision-Language Models for Perceptual Quality Assessment and Autonomous Content Adjustment in Augmented Reality**](https://arxiv.org/abs/2610.00677) <br> | arXiv | 2026-09 | [Github](https://github.com/Duke-I3T-Lab/RateAR) |
-| [**Task-Utility IQA: Rethinking Image Quality Assessment in Embodied Tasks**](https://arxiv.org/abs/2610.35905) <br> | arXiv | 2026-09 | – |
-| ![Star](https://img.shields.io/github/stars/dhryougit/Hallucination-Assessment.svg?style=social&label=Star) <br> [**VHA: VQA-based Hallucination Assessment for Generative Image Super-Resolution**](https://arxiv.org/abs/2610.25770) <br> | arXiv | 2026-10 | [Github](https://github.com/dhryougit/Hallucination-Assessment) |
-| [**Of Chains and Gains: What Reinforcement Learning changes on Reasoning-based Image Quality Assessment**](https://arxiv.org/abs/2610.33203) <br> | arXiv | 2026-10 | – |
-| [**Explicit Regional Representations For Video Quality Assessment**](https://arxiv.org/abs/2610.36978) <br> | arXiv | 2026-10 | – |
+| [**Scientific Image Quality Assessment via Multi-modal Retrieval-Augmented Generation**](https://arxiv.org/abs/2609.19634) <br> | ICMEW | 2026-07 | – |
 | [**VGIQA: Fine-Grained Image Quality Assessment with Visual Grounding Rewards**](https://arxiv.org/abs/2610.37186) <br> | arXiv | 2026-10 | – |
-| [**NightIQA: A Comprehensive Dataset and Benchmark for MLLM-Based Nighttime Image Quality Assessment**](https://arxiv.org/abs/2611.04811) <br> | WACV 2027 (accepted) | 2026-11 | – |
 | [**HIFC-IQA: Train-Free Cross-Domain Image Quality Assessment via Dual-Process Cognition**](https://neurips.cc/virtual/2026/poster/149761) <br> | NeurIPS | 2026-11 | – |
-| [**CodingVBench: Rethinking Video Quality Evaluation Beyond Generative Models**](https://arxiv.org/abs/2611.36927) <br> | arXiv | 2026-11 | – |
+| [**Bridging the Perceptual Gap: Residual-Enhanced Downscaling and Manifold-Aware Perception Alignment Adaptation for NR-IQA**](https://arxiv.org/abs/2609.16664) <br> | ICML | 2026-07 | – |
+| ![Star](https://img.shields.io/github/stars/RobinY99/MR-IQA-2.svg?style=social&label=Star) <br> [**MR-IQA-2: Faithful Image Quality Reflection via Fine-Grained Credit Assignment**](https://arxiv.org/abs/2608.18579) <br> | arXiv | 2026-08 | [Github](https://github.com/RobinY99/MR-IQA-2) |
+| [**An Evolutionary Agentic Approach for Open-ended Image Quality Perception**](https://arxiv.org/abs/2609.22942) <br> | arXiv | 2026-09 | – |
+| [**Lost in Read-out: Locating the Image Quality Gap in Vision-Language Models with a Closed-Form Edit**](https://arxiv.org/abs/2611.22564) <br> | arXiv | 2026-11 | – |
 
 ##### <a id="232-semantic-consistency-loss">2.3.2 Semantic Consistency Loss</a>
 
@@ -456,9 +468,9 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | [**WeatherCycle: Unpaired Multi-Weather Restoration via Color Space Decoupled Cycle Learning**](https://arxiv.org/abs/2509.23150) <br> | arXiv | 2025-09 | [-](-) |
 | ![Star](https://img.shields.io/github/stars/nianbai006/SDG.svg?style=social&label=Star) <br> [**Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback**](https://neurips.cc/virtual/2026/loc/sydney/poster/153460) <br> | NeurIPS | 2026-06 | [Github](https://github.com/nianbai006/SDG) |
 | [**Language-Assisted Super-Resolution from Real-World Low-Resolution Patches**](https://arxiv.org/abs/2606.31363) <br> | arXiv | 2026-06 | – |
-| [**UBLLIE: Unified Backlight and Low-Light Image Enhancement**](https://arxiv.org/abs/2608.04429) <br> | arXiv | 2026-08 | – |
-| [**DARD: Zero-Shot Degradation-Aware Retinex-Guided Diffusion for Low-Light Image Enhancement**](https://arxiv.org/abs/2608.29243) <br> | arXiv | 2026-08 | – |
+| [**DARD: Zero-Shot Degradation-Aware Retinex-Guided Diffusion for Low-Light Image Enhancement**](https://arxiv.org/abs/2608.29243) <br> | TCSVT | 2026-08 | – |
 | [**Beyond Spatial-Domain Supervision: A Relation Constrained Space for Multi-Modal Image Fusion**](https://neurips.cc/virtual/2026/poster/150788) <br> | NeurIPS | 2026-09 | – |
+| [**TDD: Target-Discrepancy Distillation for Underwater Image Enhancement**](https://arxiv.org/abs/2611.32467) <br> | arXiv | 2026-11 | – |
 
 ##### <a id="233-feedback-loops">2.3.3 Feedback Loops</a>
 
@@ -484,7 +496,6 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | [**Stable-Layers: Fine-Tuning Image Layer Decomposition Models with VLM-Scored Reinforcement Learning**](https://arxiv.org/abs/2605.30257) <br> | arXiv | 2026-05 | [Project](https://stability-ai.github.io/stable-layers.github.io/) |
 | ![Star](https://img.shields.io/github/stars/NothingIknow/VLM-CC.svg?style=social&label=Star) <br> [**White-Balance First, Adjust Later: Cross-Camera Color Constancy via Vision-Language Evaluation**](https://openaccess.thecvf.com/content/CVPR2026/html/Li_White-Balance_First_Adjust_Later_Cross-Camera_Color_Constancy_via_Vision-Language_Evaluation_CVPR_2026_paper.html) <br> | CVPR | 2026-05 | [Github](https://github.com/NothingIknow/VLM-CC) |
 | ![Star](https://img.shields.io/github/stars/shenytzzz/Follow-Your-Preference.svg?style=social&label=Star) <br> [**Follow-Your-Preference++: Rethinking Preference Alignment for Image Inpainting**](https://arxiv.org/abs/2606.03216) <br> | arXiv | 2026-06 | [Github](https://github.com/shenytzzz/Follow-Your-Preference) |
-| [**Perceptual Weight Space Programming for Diffusion Super-Resolution**](https://arxiv.org/abs/2611.18690) <br> | arXiv | 2026-11 | – |
 | [**PrismRestore: A Compact Restoration Toolbox for Agentic Image Restoration**](https://arxiv.org/abs/2611.24915) <br> | arXiv | 2026-11 | – |
 
 #### <a id="24-vlm-as-intelligent-controller-agent-based-frameworks">2.4 VLM as Intelligent Controller: Agent-Based Frameworks</a>
@@ -533,8 +544,10 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | [**HDRAgent: An Agentic Framework for Multi-Exposure HDR Imaging**](https://arxiv.org/abs/2606.09110) <br> | arXiv | 2026-06 | – |
 | [**DocIntent: Answerability-Guided Agentic Restoration for Real-World Document Visual Question Answering**](https://arxiv.org/abs/2608.29037) <br> | arXiv | 2026-08 | – |
 | ![Star](https://img.shields.io/github/stars/PolyU-VCLab/HarnessIR.svg?style=social&label=Star) <br> [**HarnessIR: Harnessing Multimodal Foundation Models for Universal Real-World Image Restoration**](https://arxiv.org/abs/2610.10133) <br> | arXiv | 2026-10 | [Github](https://github.com/PolyU-VCLab/HarnessIR) |
-| [**Evaluating Tool-Assisted Multimodal Large Language Models: A Benchmarking Methodology with Applications to Image Quality Assessment and Enhancement**](https://www.mdpi.com/2313-433X/12/12/598) <br> | Journal of Imaging | 2026-11 | – |
 | [**Compression as an Action: Agentic Joint Restoration and Compression for Degraded Images**](https://arxiv.org/abs/2611.39683) <br> | arXiv | 2026-11 | – |
+| [**SIR-Agent: Skill-Augmented Image Restoration Agent with Recursive Self-Improvement**](https://arxiv.org/abs/2611.27285) <br> | arXiv | 2026-11 | – |
+| [**PrismGPT: Proxy-Guided Learning for Region-Aware Photo Editing with Self-Synthesized Reasoning**](https://arxiv.org/abs/2609.24768) <br> | ACM MM | 2026-09 | – |
+| [**An Agentic Framework for Quality-Aware and Scenario-Adaptive Image Compression**](https://arxiv.org/abs/2611.04960) <br> | arXiv | 2026-11 | – |
 
 ##### <a id="243-iterative-refinement">2.4.3 Iterative Refinement</a>
 
@@ -558,7 +571,7 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | [**Domain-Grounded Candidate Selection for Agentic Image Editing: A Shadow Removal Case**](https://arxiv.org/abs/2608.06075) <br> | arXiv | 2026-08 | – |
 | [**SkillIR: Evolving Scene-Aware Skills for Agentic Image Restoration**](https://arxiv.org/abs/2609.21468) <br> | arXiv | 2026-09 | – |
 | [**RegionAgent: Two-Stage Preference Optimization for Regional Image Restoration**](https://arxiv.org/abs/2611.26179) <br> | arXiv | 2026-11 | – |
-| [**SIR-Agent: Skill-Augmented Image Restoration Agent with Recursive Self-Improvement**](https://arxiv.org/abs/2611.27285) <br> | arXiv | 2026-11 | – |
+| [**BluePixel: Toward Native 4K Agentic Image Editing**](https://arxiv.org/abs/2610.19882) <br> | arXiv | 2026-10 | [Github](https://github.com/vivo/BluePixel) |
 
 ---
 
@@ -577,7 +590,6 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | [**Text controllable PET denoising**](https://arxiv.org/abs/2601.20990) <br> | SPIE | 2026-01 | [-](-) |
 | [**FluoCLIP: Stain-Aware Focus Quality Assessment in Fluorescence Microscopy**](https://openaccess.thecvf.com/content/CVPR2026/html/Park_FluoCLIP_Stain-Aware_Focus_Quality_Assessment_in_Fluorescence_Microscopy_CVPR_2026_paper.html) <br> | CVPR | 2026-02 | [Project](https://fluoclip.github.io/) |
 | [**MedQ-UNI: Toward Unified Medical Image Quality Assessment and Restoration via Vision-Language Modeling**](https://arxiv.org/abs/2603.18465) <br> | arXiv | 2026-03 | [-](-) |
-| [**Assessing VLM Reliability for Medical Image Quality Evaluation Under Corruption and Bias**](https://arxiv.org/abs/2607.01973) <br> | arXiv | 2026-07 | – |
 | [**VLM- and LLM-Driven Multi-Agent System for PET Image Denoising**](https://arxiv.org/abs/2608.13791) <br> | arXiv | 2026-08 | – |
 
 ##### <a id="312-ct-and-mri">3.1.2 CT and MRI</a>
@@ -598,6 +610,8 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | [**Beyond Training from Scratch: Foundation Models for Data-Efficient and Generalizable Cardiac MRI Reconstruction**](https://arxiv.org/abs/2610.08109) <br> | arXiv | 2026-10 | – |
 | ![Star](https://img.shields.io/github/stars/CUHK-AIM-Group/UniField_plusplus.svg?style=social&label=Star) <br> [**UniField++: A Unified Agentic Framework with Loop Reasoning for MRI Field-Strength Enhancement**](https://arxiv.org/abs/2610.22982) <br> | arXiv | 2026-10 | [Github](https://github.com/CUHK-AIM-Group/UniField_plusplus) |
 | [**Measure Before You Repair: An Explainable Agent for Blind Restoration of Multi-Artifact 3-D MRI**](https://arxiv.org/abs/2611.03996) <br> | arXiv | 2026-11 | – |
+| [**Measurement-Aware Multimodal LLM for No-Reference Low-Dose CT Quality Assessment**](https://arxiv.org/abs/2611.08754) <br> | arXiv | 2026-11 | [Github](https://github.com/itu-biai/agentic-ct-iqa) |
+| [**AgentCT: A Vision-Language Agent for Universal CT Imaging**](https://arxiv.org/abs/2611.11503) <br> | arXiv | 2026-11 | – |
 
 #### <a id="32-remote-sensing-data-processing">3.2 Remote Sensing Data Processing</a>
 
@@ -610,10 +624,9 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | [**Semantic-Aware Guidance for Blind Super-Resolution of Remote Sensing Images**](https://doi.org/10.1109/lgrs.2025.3534824) <br> | IEEE Geoscience and Remote Sensing Letters | 2025-01 | [-](-) |
 | ![Star](https://img.shields.io/github/stars/Mr-Bamboo/SeG-SR.svg?style=social&label=Star) <br> [**SeG-SR: Integrating Semantic Knowledge into Remote Sensing Image Super-Resolution via Vision-Language Model**](https://doi.org/10.1109/tgrs.2025.3612420) <br> | TGRS | 2025-05 | [Github](https://github.com/Mr-Bamboo/SeG-SR) |
 | ![Star](https://img.shields.io/github/stars/Zhong-Chenchen/SenseBench.svg?style=social&label=Star) <br> [**SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models**](https://neurips.cc/virtual/2026/loc/sydney/poster/139610) <br> | NeurIPS | 2026-05 | [Github](https://github.com/Zhong-Chenchen/SenseBench) |
-| ![Star](https://img.shields.io/github/stars/zzaiyan/CoRE-UIR.svg?style=social&label=Star) <br> [**CoRE-UIR: Prior-guided common and residual experts for efficient all-in-one remote sensing image restoration**](https://arxiv.org/abs/2607.27898) <br> | arXiv | 2026-07 | [Github](https://github.com/zzaiyan/CoRE-UIR) |
+| ![Star](https://img.shields.io/github/stars/zzaiyan/CoRE-UIR.svg?style=social&label=Star) <br> [**CoRE-UIR: Prior-guided common and residual experts for efficient all-in-one remote sensing image restoration**](https://arxiv.org/abs/2607.27898) <br> | ISPRS JPRS | 2026-07 | [Github](https://github.com/zzaiyan/CoRE-UIR) |
 | [**EORestore-Agent: Fidelity-Guided Agentic Restoration of Remote Sensing Images with Composite Degradations**](https://arxiv.org/abs/2610.06196) <br> | arXiv | 2026-10 | – |
 | [**Bridging Low-Level Image Fusion and High-Level Semantic Understanding**](https://arxiv.org/abs/2611.02896) <br> | arXiv | 2026-11 | – |
-| [**Zero-Shot Benchmarking of Unified Multimodal Models for Shallow-Water UAV Image Distortion Assessment and Restoration**](https://arxiv.org/abs/2611.09740) <br> | arXiv | 2026-11 | – |
 
 ##### <a id="322-spectral-domain-tasks">3.2.2 Spectral-domain Tasks</a>
 
@@ -636,20 +649,23 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | ![Star](https://img.shields.io/github/stars/adamhazimeh/SliDer.svg?style=social&label=Star) <br> [**Semantic Document Derendering: SVG Reconstruction via Vision-Language Modeling**](https://doi.org/10.1609/aaai.v40i6.42464) <br> | AAAI | 2025-11 | [Github](https://github.com/adamhazimeh/SliDer) |
 | [**ReCAD: Reinforcement Learning Enhanced Parametric CAD Model Generation with Vision-Language Models**](https://doi.org/10.1609/aaai.v40i8.37544) <br> | AAAI | 2025-12 | [-](-) |
 | [**UniCAD: A Unified Benchmark and Universal Model for Multi-Modal Multi-Task CAD**](https://arxiv.org/abs/2606.05058) <br> | arXiv | 2026-06 | – |
-| ![Star](https://img.shields.io/github/stars/mskimS2/GuideCAD.svg?style=social&label=Star) <br> [**GuideCAD: A Lightweight Multimodal Framework for 3D CAD Model Generation via Prefix Embedding**](https://arxiv.org/abs/2606.07024) <br> | arXiv | 2026-06 | [Github](https://github.com/mskimS2/GuideCAD) |
+| ![Star](https://img.shields.io/github/stars/mskimS2/GuideCAD.svg?style=social&label=Star) <br> [**GuideCAD: A Lightweight Multimodal Framework for 3D CAD Model Generation via Prefix Embedding**](https://arxiv.org/abs/2606.07024) <br> | IEEE Access | 2025-09 | [Github](https://github.com/mskimS2/GuideCAD) |
 | [**IterCAD: An Iterative Multimodal Agent for Visually-Grounded CAD Generation and Editing**](https://aclanthology.org/2026.emnlp-main.1466/) <br> | EMNLP | 2026-06 | – |
 | [**Foundation Models for Automatic CAD Generation**](https://arxiv.org/abs/2607.05573) <br> | arXiv | 2026-07 | – |
 | ![Star](https://img.shields.io/github/stars/AdityaJoglekar/Ortho2CAD.svg?style=social&label=Star) <br> [**Ortho2CAD: 3D CAD generation from orthographic drawings using vision language models**](https://arxiv.org/abs/2607.08891) <br> | arXiv | 2026-07 | [Github](https://github.com/AdityaJoglekar/Ortho2CAD) |
 | [**Drawing-Recode: Annotation Grounding for Parametric CAD Code Generation from Raster 2D CAD Drawings**](https://arxiv.org/abs/2607.27558) <br> | arXiv | 2026-07 | – |
-| [**IndustryForge-27B: A Domain-Enhanced Multimodal Foundation Model for Industrial CAD**](https://arxiv.org/abs/2607.28050) <br> | arXiv | 2026-07 | [HuggingFace](https://huggingface.co/Nianchen/IndustryForge-27B) |
-| [**IterCAD: Iterative Program Repair for CAD Code Generation from Orthographic Views**](https://arxiv.org/abs/2608.24020) <br> | arXiv | 2026-08 | – |
+| [**IterCAD: Iterative Program Repair for CAD Code Generation from Orthographic Views**](https://arxiv.org/abs/2608.24020) <br> | ACM MM | 2026-08 | – |
 | [**A Design-Intent-Preserving Agent Harness for Parametric CAD Modeling**](https://arxiv.org/abs/2609.22688) <br> | arXiv | 2026-09 | – |
 | [**CADFather: Autonomous CAD Reconstruction through Coordinated Tool Use**](https://arxiv.org/abs/2610.09127) <br> | arXiv | 2026-10 | – |
-| [**PrimitiveCAD: An LLM-Based Point-to-CAD Reconstruction with Primitive-Aware Tokenization and Operation Alignment**](https://arxiv.org/abs/2610.08698) <br> | arXiv | 2026-10 | – |
+| [**PrimitiveCAD: An LLM-Based Point-to-CAD Reconstruction with Primitive-Aware Tokenization and Operation Alignment**](https://arxiv.org/abs/2610.08698) <br> | ACM MM | 2026-10 | – |
 | [**Look Where You Can: Active View Selection for CAD Reconstruction under Occlusion**](https://arxiv.org/abs/2610.11954) <br> | arXiv | 2026-10 | – |
-| ![Star](https://img.shields.io/github/stars/Lzy-1037/CAD-WAM.svg?style=social&label=Star) <br> [**CAD-WAM: Anticipating Geometry for Text-to-CAD Generation**](https://arxiv.org/abs/2610.39306) <br> | arXiv | 2026-10 | [Github](https://github.com/Lzy-1037/CAD-WAM) |
 | [**Composable CAD: Sketch-to-CAD Program Synthesis in Parts**](https://arxiv.org/abs/2611.01165) <br> | arXiv | 2026-10 | – |
 | [**VISTA-CAD: Vision-Informed Structured Text-to-Parametric CAD with Deterministic Verification**](https://arxiv.org/abs/2612.02631) <br> | arXiv | 2026-12 | – |
+| [**From Restoration to Redrawing: Revitalizing Ancient Chinese Characters by SVG Code Generation and Editing**](https://arxiv.org/abs/2611.24084) <br> | arXiv | 2026-11 | – |
+| [**Hand-drawn sketch to parametric 3D CAD using a multimodal LLM and an intermediate representation**](https://link.springer.com/article/10.1007/s00170-026-19035-z) <br> | IJAMT | 2026-08 | – |
+| [**AgenticCADedit: A Stateful, Tool-Mediated Agentic Approach to Multimodal 3D CAD Editing**](https://arxiv.org/abs/2609.29621) <br> | arXiv | 2026-08 | – |
+| ![Star](https://img.shields.io/github/stars/Cad-Kernel/MIRAGE-CAD.svg?style=social&label=Star) <br> [**MIRAGE-CAD: Construction-Mediated Multimodal Generation of Executable CAD Programs**](https://arxiv.org/abs/2608.28669) <br> | arXiv | 2026-08 | [Github](https://github.com/Cad-Kernel/MIRAGE-CAD) |
+| [**From Static Models to Editable CAD: A Design-Intent-Aware Framework for Reverse Parametrization**](https://arxiv.org/abs/2611.00777) <br> | arXiv | 2026-10 | – |
 
 ##### <a id="332-video-processing-tasks">3.3.2 Video Processing Tasks</a>
 
@@ -669,10 +685,16 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | ![Star](https://img.shields.io/github/stars/otanl/dreamlite-stream.svg?style=social&label=Star) <br> [**Inverting the Streaming-Diffusion Bottleneck: Video-Rate MLLM-Conditioned Edit Diffusion on a Consumer GPU**](https://arxiv.org/abs/2606.05981) <br> | arXiv | 2026-06 | [Github](https://github.com/otanl/dreamlite-stream) |
 | [**DiffCVE: Diffusion-based Compressed Video Enhancement**](https://arxiv.org/abs/2607.07195) <br> | arXiv | 2026-07 | – |
 | [**OmniVR: Audio-Video Conditional Generation for Archival Footage Restoration**](https://arxiv.org/abs/2608.04224) <br> | arXiv | 2026-08 | – |
-| ![Star](https://img.shields.io/github/stars/oceanflowlab/AESR.svg?style=social&label=Star) <br> [**Identity-Preserving Text-to-Video Generation via Agentic Enhancement and Semantic Repair**](https://arxiv.org/abs/2608.20749) <br> | arXiv | 2026-08 | [Github](https://github.com/oceanflowlab/AESR) |
 | [**Zero-Shot Video Restoration and Enhancement with Text-to-Image Latent Diffusion Models and Multi-Modal References**](https://arxiv.org/abs/2608.26476) <br> | arXiv | 2026-08 | – |
-| [**ClearText-Video: A Large-Scale Text-Centric Video Dataset Bridging Video Restoration and Scene-Text Enhancement**](https://eccv.ecva.net/virtual/2026/poster/3992) <br> | ECCV | 2026-08 | – |
 | [**AlbumVSR: Identity-Preserving Face Video Super-Resolution from a Personal Photo Album**](https://arxiv.org/abs/2610.39001) <br> | arXiv | 2026-10 | – |
+| [**Explicit Regional Representations For Video Quality Assessment**](https://arxiv.org/abs/2610.36978) <br> | arXiv | 2026-10 | – |
+| [**Multi-Dimensional Quality Assessment for AI-Generated Human-Centric Videos: Dataset and Model**](https://arxiv.org/abs/2607.16742) <br> | TCSVT | 2026-07 | – |
+| [**CodecArena: Codec Quality Assessment via Visual Reinforcement Learning**](https://arxiv.org/abs/2608.09139) <br> | arXiv | 2026-08 | – |
+| ![Star](https://img.shields.io/github/stars/batuhanntosun/RG-FVR.svg?style=social&label=Star) <br> [**RGFVR: Reference-Guided Face Video Restoration with Flow Matching**](https://arxiv.org/abs/2606.16401) <br> | BMVC | 2026-06 | [Github](https://github.com/batuhanntosun/RG-FVR) |
+| [**ViRA: Agentic Recovery for Robust Video Understanding under Corruption**](https://arxiv.org/abs/2611.40115) <br> | arXiv | 2026-11 | – |
+| [**CompressedVQA-AEV: Full-Reference and No-Reference Quality Assessment Models for Asymmetric Encoded Videos**](https://arxiv.org/abs/2607.04606) <br> | arXiv | 2026-07 | – |
+| [**Beyond Source Prompts: Towards Visually Grounded AI-Generated Video Quality Assessment**](https://arxiv.org/abs/2610.21758) <br> | arXiv | 2026-10 | [Github](https://github.com/lolo123-123/VGCap) |
+| [**V2VFusion: Text-Controlled Video-to-Video Diffusion for Degradation-Aware Video Fusion**](https://arxiv.org/abs/2611.27063) <br> | NeurIPS | 2026-11 | [Github](https://github.com/ChenDoubleJ/V2VFusion) |
 
 
 ##### <a id="333-3d-processing-tasks">3.3.3 3D Processing Tasks</a>
@@ -685,6 +707,11 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | [**Training-Free Multi-View Extension of IC-Light for Textual Position-Aware Scene Relighting**](https://arxiv.org/abs/2511.13684) <br> | arXiv | 2025-11 | [-](-) |
 | ![Star](https://img.shields.io/github/stars/TAU-VAILab/Lang3D-XL.svg?style=social&label=Star) <br> [**Lang3D-XL: Language Embedded 3D Gaussians for Large-scale Scenes**](https://doi.org/10.1145/3757377.3763973) <br> | SIGGRAPH Asia | 2025-12 | [Github](https://github.com/TAU-VAILab/Lang3D-XL) |
 | [**Beyond a Single Score: No-reference Multi-dimensional Geometric Quality Assessment of Denoised Point Clouds**](https://arxiv.org/abs/2612.01291) <br> | arXiv | 2026-12 | – |
+| [**SpatialQ: Understanding 3D Gaussian Splatting Scene Quality via Visual-based MLLM**](https://arxiv.org/abs/2607.26595) <br> | arXiv | 2026-07 | – |
+| [**3DGSI-Assessor: A Large-Scale Dataset and An LMM-based Method for 3D Gaussian Splatting Image Quality Assessment**](https://arxiv.org/abs/2608.03279) <br> | arXiv | 2026-08 | – |
+| [**PCQA-R1: Advancing Generalized 3D Point Cloud Quality Assessment with Reinforcement Learning**](https://arxiv.org/abs/2608.18627) <br> | arXiv | 2026-08 | – |
+| [**3DGS-VBench+ and 3DGSV-Assessor: A Multi-Dimensional Subjective Benchmark and a Reference-Flexible Objective Model for 3D Gaussian Splatting Video Quality Assessment**](https://arxiv.org/abs/2611.04498) <br> | arXiv | 2026-11 | – |
+| [**LIFT: Lifting Language-Controlled Image Fusion to Free-Viewpoint 3D Scenes**](https://arxiv.org/abs/2611.25696) <br> | arXiv | 2026-11 | – |
 
 ---
 
@@ -713,6 +740,24 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | CT denoising | [Mayo-2016](https://pubmed.ncbi.nlm.nih.gov/29027235/) | 4,800/1,136 | [Download](https://www.aapm.org/grandchallenge/lowdosect/) | Challenge dataset used for low-dose CT denoising and reconstruction. |
 | CT denoising | [Mayo-2020](https://pubmed.ncbi.nlm.nih.gov/29027235/) | 2,400/580 | [Download](https://www.kaggle.com/datasets/tridibjyotidas/mayo-2020-preprocessed/data) | Preprocessed low-dose CT dataset for training and evaluation. |
 
+### <a id="benchmark-and-evaluation-papers">Benchmark and Evaluation Papers</a>
+
+|  Title  |   Venue  |   Date   |   Code   |
+|:--------|:--------:|:--------:|:--------:|
+| [**RTE-FM-Dehazer: Radiative Transfer Equation Inspired Flow Matching for Real-World Image Dehazing**](https://eccv.ecva.net/virtual/2026/poster/4242) <br> | ECCV | 2026-07 | – |
+| [**NightIQA: A Comprehensive Dataset and Benchmark for MLLM-Based Nighttime Image Quality Assessment**](https://arxiv.org/abs/2611.04811) <br> | WACV 2027 (accepted) | 2026-11 | – |
+| [**CodingVBench: Rethinking Video Quality Evaluation Beyond Generative Models**](https://arxiv.org/abs/2611.36927) <br> | arXiv | 2026-11 | – |
+| [**Evaluating Tool-Assisted Multimodal Large Language Models: A Benchmarking Methodology with Applications to Image Quality Assessment and Enhancement**](https://www.mdpi.com/2313-433X/12/12/598) <br> | Journal of Imaging | 2026-11 | – |
+| [**Assessing VLM Reliability for Medical Image Quality Evaluation Under Corruption and Bias**](https://arxiv.org/abs/2607.01973) <br> | arXiv | 2026-07 | – |
+| [**Zero-Shot Benchmarking of Unified Multimodal Models for Shallow-Water UAV Image Distortion Assessment and Restoration**](https://arxiv.org/abs/2611.09740) <br> | arXiv | 2026-11 | – |
+| [**ClearText-Video: A Large-Scale Text-Centric Video Dataset Bridging Video Restoration and Scene-Text Enhancement**](https://eccv.ecva.net/virtual/2026/poster/3992) <br> | ECCV | 2026-08 | – |
+| [**MDTD-ArtIR: Benchmarking Image Editing and Restoration Models for Art Image Restoration under Texture-Overlay Degradations**](https://arxiv.org/abs/2608.00736) <br> | arXiv | 2026-08 | – |
+| [**Improving Complex Moiré Removal with Generative Supervision**](https://arxiv.org/abs/2608.17883) <br> | arXiv | 2026-08 | – |
+| [**VGA-BenchV2: An Expanded Unified Benchmark and Multi-Model Framework for Evaluating Video Aesthetics and Generation Quality**](https://arxiv.org/abs/2608.25452) <br> | IJCAI | 2026-08 | – |
+| [**OmniMech: All-in-one Multimodal Mechanical Benchmark for 3D Reconstruction**](https://arxiv.org/abs/2608.05539) <br> | arXiv | 2026-08 | – |
+| [**Systematic Evaluation of Underwater Image Reconstruction**](https://arxiv.org/abs/2608.11425) <br> | arXiv | 2026-08 | – |
+| [**Do Underwater Image Quality Metrics Agree with Human Perception? A Benchmark with Human Choices, Simple Edits and Generative Drift**](https://arxiv.org/abs/2611.18429) <br> | WACV 2027 WS (WVAQ, accepted) | 2026-11 | [Github](https://github.com/TrustUIQA/TrustUIQA) |
+
 
 ---
 
@@ -733,6 +778,7 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | [**The New Frontier of Quality Evaluation for Visual Sensors: A Survey of Large Multimodal Model-Based Methods**](https://www.mdpi.com/1424-8220/26/8/2530) <br> | Sensors | 2026-04 | – | A survey of large multimodal models for evaluating image and video quality. |
 | [**Medical Vision-Language Models: Existing Technologies, Clinical Applications and Future Directions**](https://www.mdpi.com/1424-8220/26/13/3998) <br> | Sensors | 2026-06 | – | Medical vision–language models, including model design and clinical applications. |
 | [**Semantic and Multimodal Approaches to Content Restoration: An Image-Centered Review**](https://www.mdpi.com/1424-8220/26/22/7344) <br> | Sensors | 2026-11 | – | An image-centered review of semantic and multimodal methods for content restoration. |
+| [**Vision–Language Models in Ultrasound Imaging: A Comprehensive Review**](https://www.mdpi.com/2313-433x/12/10/493) <br> | J. Imaging | 2026-10 | – | Ultrasound vision-language models, including scan-quality and standard-plane tasks. |
 
 
 ---
@@ -775,3 +821,5 @@ ICLR 2025, Spotlight. [[Paper](https://iclr.cc/virtual/2025/poster/28550)] [[Git
 | [**Generalizable Detection of AI Generated Images with Large Models and Fuzzy Decision Tree**](https://arxiv.org/abs/2603.28508) <br> | arXiv | 2026-03 | [-](-) |
 | [**When Detectors Forget Forensics: Blocking Semantic Shortcuts for Generalizable AI-Generated Image Detection**](https://arxiv.org/abs/2603.09242) <br> | arXiv | 2026-03 | [-](-) |
 | [**Geometric Similarity in VLM Low-Level Vision Representations**](https://arxiv.org/abs/2610.00848) <br> | arXiv | 2026-10 | – |
+| [**Of Chains and Gains: What Reinforcement Learning changes on Reasoning-based Image Quality Assessment**](https://arxiv.org/abs/2610.33203) <br> | arXiv | 2026-10 | – |
+| ![Star](https://img.shields.io/github/stars/dhryougit/Hallucination-Assessment.svg?style=social&label=Star) <br> [**VHA: VQA-based Hallucination Assessment for Generative Image Super-Resolution**](https://arxiv.org/abs/2610.25770) <br> | arXiv | 2026-10 | [Github](https://github.com/dhryougit/Hallucination-Assessment) |
